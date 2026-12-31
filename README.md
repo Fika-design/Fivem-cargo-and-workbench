@@ -1,5 +1,5 @@
 Rob Run, inspired, cargo carry, and a workbench, for fivem, the item is still in development, and it's free to use, idc much, it uses qbox and ox_lib, target, and inventory.
-
+And the reward items, you set them as you like.
 the items you need to add are:
 
 ```['cargo_uncommon'] = {
@@ -10,7 +10,7 @@ the items you need to add are:
     stack = false,
     close = false,
     consume = 0,
-},
+}, 
    ['cargo_workbench'] = {
     label = 'Cargo Workbench',
     description = 'A placeable table for processing sealed collectible cargo.',
@@ -24,4 +24,4 @@ the items you need to add are:
     }
 },
 
-```And the reward items, you set them as you like.
+
