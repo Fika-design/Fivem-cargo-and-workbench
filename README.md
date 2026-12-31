@@ -1,6 +1,7 @@
 Rob Run, inspired, cargo carry, and a workbench, for fivem, the item is still in development, and it's free to use, idc much, it uses qbox and ox_lib, target, and inventory.
 
 the items you need to add are:
+
 **['cargo_uncommon'] = {
     label = 'Uncommon Cargo',
     description = 'A sealed cargo crate carried with both hands.',
