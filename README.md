@@ -1,5 +1,7 @@
-Rob Run, inspired, cargo carry, and a workbench, for fivem, the item is still in development, and it's free to use, idc much, it uses qbox and ox_lib, target, and inventory.
+Rob Run, inspired, cargo carry, and a workbench, for fivem, the item is still in development, and it's free to use, idc much, it uses qbox and ox_lib, target, and inventory. the item will be every 2 days updated for new versions and improvements.
+
 And the reward items, you set them as you like.
+
 the items you need to add are:
 
 ```['cargo_uncommon'] = {
