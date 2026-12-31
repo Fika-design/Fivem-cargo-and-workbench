@@ -10,8 +10,8 @@ the items you need to add are:
     stack = false,
     close = false,
     consume = 0,
-},```
-    ```['cargo_workbench'] = {
+},
+   ['cargo_workbench'] = {
     label = 'Cargo Workbench',
     description = 'A placeable table for processing sealed collectible cargo.',
     weight = 10000,
@@ -22,6 +22,6 @@ the items you need to add are:
     client = {
         event = 'cargo_workbench:client:place'
     }
-},```
+},
 
-And the reward items, you set them as you like.
+```And the reward items, you set them as you like.
